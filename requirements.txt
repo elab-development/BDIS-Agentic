@@ -1,2 +1,0 @@
-python-dotenv
-smolagents[openai,telemetry]==1.26.0

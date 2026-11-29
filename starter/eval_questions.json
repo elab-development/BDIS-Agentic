@@ -1,0 +1,14 @@
+[
+  {"question": "How many points is the final integration project worth?", "expected_source": "grading_policy.md", "expected_keyword": "30"},
+  {"question": "What is the default context window size in Ollama?", "expected_source": "ollama_notes.md", "expected_keyword": "4096"},
+  {"question": "How much RAM do the lab virtual machines have?", "expected_source": "lab_environment.md", "expected_keyword": "4 GB"},
+  {"question": "When is the deadline for the first homework?", "expected_source": "calendar_deadlines.md", "expected_keyword": "4 December"},
+  {"question": "How much do I lose if I hand in homework late?", "expected_source": "grading_policy.md", "expected_keyword": "10 percent"},
+  {"question": "Which port does the Airflow web interface use?", "expected_source": "docker_notes.md", "expected_keyword": "8080"},
+  {"question": "What was decided about the thesis at the October supervisor meeting?", "expected_source": "meeting_notes_2026_10.md", "expected_keyword": "chunking"},
+  {"question": "What does a distance of 0 mean in a Chroma collection with cosine space?", "expected_source": "vector_databases.md", "expected_keyword": "same direction"},
+  {"question": "What happens to my files when the lab session ends?", "expected_source": "lab_environment.md", "expected_keyword": "reset"},
+  {"question": "How many labs do I have to attend?", "expected_source": "faq.md", "expected_keyword": "10"},
+  {"question": "What is the capital of Australia?", "expected_source": null, "expected_keyword": null},
+  {"question": "What is the Wi-Fi password in the lab?", "expected_source": null, "expected_keyword": null}
+]
