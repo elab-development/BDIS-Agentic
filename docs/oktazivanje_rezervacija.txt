@@ -1,0 +1,4 @@
+Otkazivanje rezervacija
+Rezervaciju je moguće otkazati najkasnije dva sata pre dolaska.
+Za grupe od osam i više gostiju rok za otkazivanje je 24 sata.
+Ako gost ne dođe, a rezervacija nije otkazana, restoran može da naplati 20% procenjenog računa.

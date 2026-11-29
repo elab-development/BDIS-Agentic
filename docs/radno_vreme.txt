@@ -1,0 +1,5 @@
+Radno vreme restorana
+Od ponedeljka do četvrtka restoran radi od 11 do 23 časa.
+Petkom i subotom radi od 11 do 01 čas posle ponoći.
+Nedeljom radi od 12 do 22 časa.
+Kuhinja prestaje da prima porudžbine sat vremena pre zatvaranja.
